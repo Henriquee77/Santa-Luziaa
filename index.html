@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festa Junina Santa Luzia | Paróquia Santa Luzia</title>
+  <meta name="description" content="Festa Julina da Paróquia Santa Luzia em Samambaia Sul, Brasília/DF. Comidas típicas, quadrilha, fogueira, barracas e muita tradição. Venha celebrar com a gente!" />
+  <meta name="theme-color" content="#3d0a14" />
+
+  <!-- Fontes: Rye (títulos festa junina) + Cinzel Decorative + corpo Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Cinzel+Decorative:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER FIXO ===================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon" aria-hidden="true">✦</span>
+        <span class="logo-text">
+          <strong>Santa Luzia</strong>
+          <small>Festa Junina</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#santos" class="nav-link">Santos</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#programacao" class="nav-link">Programação</a>
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#localizacao" class="nav-link">Localização</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-toggle" id="cartToggle" aria-label="Abrir carrinho">
+          <span aria-hidden="true">🛒</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bandeirinhas no topo -->
+    <div class="bandeirinhas" aria-hidden="true"></div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="lamps" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Paróquia Santa Luzia &bull; Samambaia Sul - DF</p>
+      <h1 class="hero-title">Festa Julina<br /><span>Santa Luzia</span></h1>
+      <p class="hero-subtitle">
+        Venha celebrar a fé, a tradição e a alegria das festas juninas! Comidas típicas,
+        quadrilha, fogueira, barracas e muita animação para toda a família.
+      </p>
+      <div class="hero-buttons">
+        <a href="#programacao" class="btn btn-primary">Ver Programação</a>
+        <a href="#cardapio" class="btn btn-outline">Conferir Cardápio</a>
+      </div>
+    </div>
+    <div class="bandeirinhas" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===================== CONTADOR REGRESSIVO ===================== -->
+  <section class="countdown-section" aria-label="Contagem regressiva para a festa">
+    <h2 class="section-title light">Contagem Regressiva</h2>
+    <p class="countdown-caption">Faltam pouco para a maior festa julina de Samambaia!</p>
+    <div class="countdown" id="countdown">
+      <div class="count-box"><span id="days">00</span><small>Dias</small></div>
+      <div class="count-box"><span id="hours">00</span><small>Horas</small></div>
+      <div class="count-box"><span id="minutes">00</span><small>Minutos</small></div>
+      <div class="count-box"><span id="seconds">00</span><small>Segundos</small></div>
+    </div>
+    <p class="countdown-date" id="countdownDate"></p>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="section" id="sobre">
+    <div class="bandeirinhas top" aria-hidden="true"></div>
+    <div class="container">
+      <h2 class="section-title">Sobre a Festa</h2>
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <p>
+            A <strong>Festa Julina Santa Luzia</strong> é uma das tradições mais queridas
+            da nossa comunidade. Há anos a Paróquia abre suas portas para receber fiéis,
+            famílias e amigos em uma celebração repleta de fé, gratidão e alegria.
+          </p>
+          <p>
+            Entre bandeirinhas coloridas, o aconchego da fogueira e o aroma das comidas típicas,
+            cada edição reúne a comunidade em torno daquilo que nos une: a devoção aos santos
+            juninos e o amor ao próximo.
+          </p>
+          <p>
+            Toda a renda é revertida para as obras sociais e a manutenção da nossa Paróquia.
+            Ao participar, você ajuda a manter viva a nossa fé e a nossa cultura. Seja
+            muito bem-vindo!
+          </p>
+          <ul class="sobre-list">
+            <li>Fogueira tradicional de São João</li>
+            <li>Apresentações de quadrilha</li>
+            <li>Música ao vivo e forró</li>
+            <li>Barracas com comidas típicas</li>
+          </ul>
+        </div>
+        <div class="sobre-image">
+          <img src="images/igreja.png" alt="Igreja da Paróquia Santa Luzia" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SANTOS HOMENAGEADOS ===================== -->
+  <section class="section dark" id="santos">
+    <div class="container">
+      <h2 class="section-title light">Santos Homenageados</h2>
+      <p class="section-subtitle">A nossa festa celebra com devoção os padroeiros do mês de junho.</p>
+      <div class="santos-grid">
+        <article class="santo-card">
+          <div class="santo-img"><img src="images/santo-antonio.png" alt="Imagem de Santo Antônio" loading="lazy" /></div>
+          <h3>Santo Antônio</h3>
+          <p class="santo-date">13 de Junho</p>
+          <p>Conhecido como o santo casamenteiro e protetor dos pobres e dos objetos perdidos.</p>
+        </article>
+        <article class="santo-card">
+          <div class="santo-img"><img src="images/sao-joao.png" alt="Imagem de São João Batista" loading="lazy" /></div>
+          <h3>São João</h3>
+          <p class="santo-date">24 de Junho</p>
+          <p>O profeta que batizou Jesus, celebrado com fogueiras, fogos e muita festa.</p>
+        </article>
+        <article class="santo-card">
+          <div class="santo-img"><img src="images/sao-pedro.png" alt="Imagem de São Pedro" loading="lazy" /></div>
+          <h3>São Pedro</h3>
+          <p class="santo-date">29 de Junho</p>
+          <p>Apóstolo e guardião das chaves do céu, padroeiro dos pescadores e das viúvas.</p>
+        </article>
+        <article class="santo-card">
+          <div class="santo-img"><img src="images/santa-luzia.png" alt="Imagem de Santa Luzia" loading="lazy" /></div>
+          <h3>Santa Luzia</h3>
+          <p class="santo-date">Padroeira</p>
+          <p>Padroeira da nossa Paróquia, protetora da visão e símbolo de luz e fé.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section class="section" id="galeria">
+    <div class="bandeirinhas top" aria-hidden="true"></div>
+    <div class="container">
+      <h2 class="section-title">Galeria de Fotos</h2>
+      <p class="section-subtitle">Momentos especiais das nossas Festas Juninas. Clique para ampliar.</p>
+
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" id="galPrev" aria-label="Foto anterior">&#8249;</button>
+
+        <div class="carousel-track-outer">
+          <div class="carousel-track" id="galTrack">
+            <div class="carousel-slide">
+              <img src="images/galeria/foto1.jpeg" alt="Pessoas dançando quadrilha na festa junina" loading="lazy" />
+              <div class="carousel-caption">Quadrilha animada</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto2.jpeg" alt="Mesa com comidas típicas juninas" loading="lazy" />
+              <div class="carousel-caption">Comidas típicas</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto3.jpeg" alt="Fogueira tradicional de São João" loading="lazy" />
+              <div class="carousel-caption">Fogueira de São João</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto4.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto5.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto6.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto7.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto8.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto9.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/galeria/foto10.jpeg" alt="Barracas decoradas com bandeirinhas" loading="lazy" />
+              <div class="carousel-caption">Barracas da Festa Junina</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-btn next" id="galNext" aria-label="Próxima foto">&#8250;</button>
+      </div>
+
+      <div class="carousel-dots" id="galDots"></div>
+      <div class="carousel-counter" id="galCounter">1 / 10</div>
+    </div>
+  </section>
+
+  <!-- ===================== PROGRAMAÇÃO ===================== -->
+  <section class="section dark" id="programacao">
+    <div class="container">
+      <h2 class="section-title light">Programação</h2>
+      <p class="section-subtitle">Confira a agenda completa de atrações da Festa Junina.</p>
+      <div class="programacao-list">
+        <div class="prog-item">
+          <span class="prog-time">18h00</span>
+          <div class="prog-info"><h3>Abertura &amp; Bênção</h3><p>Acolhida da comunidade e bênção das barracas.</p></div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-time">19h00</span>
+          <div class="prog-info"><h3>Abertura das Barracas</h3><p>Comidas típicas, doces e bebidas para todos os gostos.</p></div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-time">20h00</span>
+          <div class="prog-info"><h3>Quadrilha Junina</h3><p>Apresentação dos grupos de quadrilha da paróquia.</p></div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-time">21h00</span>
+          <div class="prog-info"><h3>Acendimento da Fogueira</h3><p>Momento tradicional em homenagem a São João.</p></div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-time">21h30</span>
+          <div class="prog-info"><h3>Forró ao Vivo</h3><p>Música e dança para animar a noite até o fim.</p></div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-time">23h00</span>
+          <div class="prog-info"><h3>Sorteio de Prêmios</h3><p>Resultado da rifa beneficente da comunidade.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CARDÁPIO ===================== -->
+  <section class="section" id="cardapio">
+    <div class="bandeirinhas top" aria-hidden="true"></div>
+    <div class="container">
+      <h2 class="section-title">Cardápio Típico</h2>
+      <p class="section-subtitle">Escolha suas delícias e monte seu pedido. Os preços são simbólicos.</p>
+      <div class="cardapio-grid" id="cardapioGrid">
+        <!-- Itens inseridos via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCALIZAÇÃO ===================== -->
+  <section class="section dark" id="localizacao">
+    <div class="container">
+      <h2 class="section-title light">Como Chegar</h2>
+      <p class="section-subtitle">
+        Estamos te esperando na Paróquia Santa Luzia, em Samambaia Sul.
+      </p>
+
+      <div class="local-grid">
+        <div class="local-info">
+
+          <h3 class="icon-title">
+            <!-- Ícone localização -->
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5S13.4 11.5 12 11.5z"/>
+            </svg>
+            Endereço
+          </h3>
+
+          <p>
+            QS 304 Conjunto 05 Lote 01/03<br />
+            Samambaia Sul - Brasília/DF
+          </p>
+
+          <h3 class="icon-title">
+            <!-- Ícone telefone -->
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.6 10.8c1.4 2.7 3.9 5.2 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3 1.3.4 2.7.6 4.1.6.7 0 1.3.6 1.3 1.3V21c0 .7-.6 1.3-1.3 1.3C11.8 22.3 1.7 12.2 1.7 2.3 1.7 1.6 2.3 1 3 1h3.5c.7 0 1.3.6 1.3 1.3 0 1.4.2 2.8.6 4.1.1.4 0 .9-.3 1.2l-2.2 2.2z"/>
+            </svg>
+            Telefone
+          </h3>
+
+          <p>
+            <a href="tel:+556130410022">(61) 3041-0022</a>
+          </p>
+
+          <h3 class="icon-title">
+            <!-- Ícone Instagram -->
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5.2c2.7 0 4.8 2.1 4.8 4.8S14.7 16.8 12 16.8 7.2 14.7 7.2 12 9.3 7.2 12 7.2zm0 8c-1.8 0-3.2-1.4-3.2-3.2S10.2 8.8 12 8.8s3.2 1.4 3.2 3.2-1.4 3.2-3.2 3.2zm4.9-8.5c-.6 0-1.1-.5-1.1-1.1S16.3 4.5 16.9 4.5s1.1.5 1.1 1.1-.5 1.1-1.1 1.1z"/>
+            </svg>
+            Instagram
+          </h3>
+
+          <p>
+            <a href="https://instagram.com/santaluzia13" target="_blank" rel="noopener">
+              @santaluzia13
+            </a>
+          </p>
+
+        </div>
+
+        <div class="local-map">
+          <iframe
+            title="Mapa da Paróquia Santa Luzia"
+            src="https://www.google.com/maps?q=QS+304+Conjunto+05+Samambaia+Sul+Brasilia+DF&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="footer">
+    <div class="bandeirinhas top" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-logo">Paróquia Santa Luzia</h3>
+        <p>Festa Julina — Fé, tradição e alegria reunindo a nossa comunidade.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+
+        <p>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M3.654 1.328a.678.678 0 0 1 .737-.082l2.522 1.261c.329.165.445.57.263.889l-1.134 1.982a.678.678 0 0 0 .154.834l2.457 2.457a.678.678 0 0 0 .834.154l1.982-1.134c.32-.182.724-.066.889.263l1.261 2.522a.678.678 0 0 1-.082.737l-1.272 1.272c-.34.34-.845.48-1.308.363C7.482 14.57 1.43 8.518.965 4.607c-.117-.463.022-.968.363-1.308L3.654 1.328z"/>
+          </svg>
+          <a href="tel:+556130410022">(61) 3041-0022</a>
+        </p>
+
+        <p>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 0a5 5 0 0 0-5 5c0 3.25 5 11 5 11s5-7.75 5-11a5 5 0 0 0-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+          </svg>
+          QS 304 Conjunto 05 Lote 01/03<br />Samambaia Sul - Brasília/DF
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <nav class="footer-nav">
+          <a href="#sobre">Sobre</a>
+          <a href="#santos">Santos</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#programacao">Programação</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#localizacao">Localização</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Paróquia Santa Luzia — Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- ===================== CARRINHO LATERAL ===================== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button class="cart-close" id="cartClose" aria-label="Fechar carrinho">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Seu carrinho está vazio. Adicione delícias do cardápio! 🌽</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-primary" id="checkout">Finalizar Pedido</button>
+        <button class="btn btn-outline" id="clearCart">Limpar Carrinho</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
